@@ -1,0 +1,45 @@
+{
+  "name": "@fena/api",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch --env-file-if-exists=../../.env src/api.ts",
+    "start": "node dist/api.js",
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run --project unit",
+    "test:integration": "vitest run --project integration",
+    "db:generate": "drizzle-kit generate",
+    "db:check": "tsx scripts/check-migration-drift.ts",
+    "db:migrate": "tsx --env-file-if-exists=../../.env src/migrate.ts",
+    "db:setup": "tsx --env-file-if-exists=../../.env src/migrate.ts --seed",
+    "migrate": "node dist/migrate.js",
+    "dev:worker": "tsx watch --env-file-if-exists=../../.env src/worker.ts",
+    "start:worker": "node dist/worker.js"
+  },
+  "dependencies": {
+    "@fastify/rate-limit": "11.3.0",
+    "@fena/contracts": "0.1.0",
+    "drizzle-orm": "0.45.4",
+    "fastify": "5.12.8",
+    "fastify-type-provider-zod": "7.0.0",
+    "nodemailer": "10.6.5",
+    "pg": "8.23.1",
+    "pg-boss": "12.39.0",
+    "pino": "10.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@testcontainers/postgresql": "12.2.2",
+    "@types/node": "24.19.2",
+    "@types/pg": "8.23.1",
+    "drizzle-kit": "0.31.11",
+    "fast-check": "4.11.0",
+    "testcontainers": "12.2.2",
+    "tsx": "4.23.15",
+    "typescript": "6.0.3",
+    "vitest": "5.1.1"
+  }
+}

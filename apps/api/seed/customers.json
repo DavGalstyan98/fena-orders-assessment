@@ -1,0 +1,76 @@
+[
+  {
+    "id": "cus_001",
+    "name": "Alice Taylor",
+    "email": "alice@example.com",
+    "deliveryCountry": "GB",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 3,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": [
+      { "code": "WELCOME10", "expired": false, "discountPercentage": 10, "category": null },
+      { "code": "FURN20", "expired": false, "discountPercentage": 20, "category": "furniture" },
+      { "code": "SPRING15", "expired": true, "discountPercentage": 15, "category": null }
+    ]
+  },
+  {
+    "id": "cus_002",
+    "name": "Siobhán Murphy",
+    "email": "siobhan@example.com",
+    "deliveryCountry": "IE",
+    "orderCurrency": "EUR",
+    "completedOrdersCount": 1,
+    "abandonedOrdersCount": 2,
+    "discountCoupons": [
+      { "code": "ELEC15", "expired": false, "discountPercentage": 15, "category": "electronics" },
+      { "code": "HALF12", "expired": false, "discountPercentage": 12.5, "category": null }
+    ]
+  },
+  {
+    "id": "cus_003",
+    "name": "Ben Carter",
+    "email": "ben@example.com",
+    "deliveryCountry": "GB",
+    "orderCurrency": "EUR",
+    "completedOrdersCount": 0,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": [
+      { "code": "WELCOME10", "expired": false, "discountPercentage": 10, "category": null }
+    ]
+  },
+  {
+    "id": "cus_004",
+    "name": "Aoife Byrne",
+    "email": "aoife@example.com",
+    "deliveryCountry": "IE",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 7,
+    "abandonedOrdersCount": 1,
+    "discountCoupons": [
+      { "code": "FREE100", "expired": false, "discountPercentage": 100, "category": null }
+    ]
+  },
+  {
+    "id": "cus_005",
+    "name": "Charlie Davies",
+    "email": "charlie@example.com",
+    "deliveryCountry": "GB",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 0,
+    "abandonedOrdersCount": 5,
+    "discountCoupons": []
+  },
+  {
+    "id": "cus_006",
+    "name": "Dana Smith",
+    "email": "Dana.Smith@Example.com",
+    "deliveryCountry": "GB",
+    "orderCurrency": "GBP",
+    "completedOrdersCount": 2,
+    "abandonedOrdersCount": 0,
+    "discountCoupons": [
+      { "code": "ELEC5", "expired": false, "discountPercentage": 5, "category": "electronics" },
+      { "code": "OLDELEC", "expired": true, "discountPercentage": 25, "category": "electronics" }
+    ]
+  }
+]

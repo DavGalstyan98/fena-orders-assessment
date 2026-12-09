@@ -1,0 +1,7 @@
+node_modules
+dist
+coverage
+package-lock.json
+apps/api/drizzle
+playwright-report
+test-results

@@ -1,0 +1,2 @@
+ALTER TABLE "fake_provider_refunds" DROP CONSTRAINT "fake_provider_refunds_outcome_valid";--> statement-breakpoint
+ALTER TABLE "fake_provider_refunds" ADD CONSTRAINT "fake_provider_refunds_outcome_valid" CHECK ("fake_provider_refunds"."outcome" IN ('succeeded', 'declined', 'cancelled'));

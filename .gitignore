@@ -1,0 +1,17 @@
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+playwright-report/
+test-results/
+test-results-stack/
+.DS_Store
+.drift-check/
+*.log
+.vite/
+# Private keys and certificates never belong in the repository.
+*.pem
+*.key

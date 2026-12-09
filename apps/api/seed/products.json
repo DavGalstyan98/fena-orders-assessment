@@ -1,0 +1,110 @@
+[
+  {
+    "id": "prd_001",
+    "name": "Oak Dining Table",
+    "shortDescription": "Solid oak table, seats six.",
+    "inStock": 5,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 49999, "eurMinor": 57999 }
+  },
+  {
+    "id": "prd_002",
+    "name": "Ergonomic Office Chair",
+    "shortDescription": "Adjustable lumbar support. Last unit.",
+    "inStock": 1,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 18999, "eurMinor": 21999 }
+  },
+  {
+    "id": "prd_003",
+    "name": "Standing Desk",
+    "shortDescription": "Electric height-adjustable desk. Made to order.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": true,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 39900, "eurMinor": 45900 }
+  },
+  {
+    "id": "prd_004",
+    "name": "Bookshelf",
+    "shortDescription": "Five-shelf pine bookshelf.",
+    "inStock": 100,
+    "allowSellingWhenOutOfStock": false,
+    "category": "furniture",
+    "priceList": { "gbpMinor": 7999, "eurMinor": 9299 }
+  },
+  {
+    "id": "prd_005",
+    "name": "Wireless Headphones",
+    "shortDescription": "Noise-cancelling over-ear headphones.",
+    "inStock": 25,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 12999, "eurMinor": 14999 }
+  },
+  {
+    "id": "prd_006",
+    "name": "27-inch 4K Monitor",
+    "shortDescription": "IPS panel, USB-C. UK stock only.",
+    "inStock": 8,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 32999 }
+  },
+  {
+    "id": "prd_007",
+    "name": "USB-C Travel Adapter",
+    "shortDescription": "EU/UK/US plugs. Ireland only.",
+    "inStock": 50,
+    "allowSellingWhenOutOfStock": false,
+    "category": "electronics",
+    "priceList": { "eurMinor": 2499 }
+  },
+  {
+    "id": "prd_008",
+    "name": "Ceramic Mug",
+    "shortDescription": "350 ml stoneware mug.",
+    "inStock": 200,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "gbpMinor": 333, "eurMinor": 399 }
+  },
+  {
+    "id": "prd_009",
+    "name": "Desk Lamp",
+    "shortDescription": "LED lamp with dimmer. Sold out.",
+    "inStock": 0,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "gbpMinor": 2999, "eurMinor": 3499 }
+  },
+  {
+    "id": "prd_010",
+    "name": "Sticker",
+    "shortDescription": "Vinyl logo sticker.",
+    "inStock": 1000,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": { "gbpMinor": 1, "eurMinor": 1 }
+  },
+  {
+    "id": "prd_011",
+    "name": "Laptop Sleeve",
+    "shortDescription": "Neoprene 14-inch sleeve. Backorder allowed.",
+    "inStock": 3,
+    "allowSellingWhenOutOfStock": true,
+    "category": "electronics",
+    "priceList": { "gbpMinor": 2999, "eurMinor": 3499 }
+  },
+  {
+    "id": "prd_012",
+    "name": "Discontinued Vase",
+    "shortDescription": "No longer priced in any currency.",
+    "inStock": 4,
+    "allowSellingWhenOutOfStock": false,
+    "category": null,
+    "priceList": {}
+  }
+]

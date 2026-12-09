@@ -1,0 +1,54 @@
+{
+  "name": "fena-orders",
+  "private": true,
+  "description": "Orders module — Fena full-stack engineering assessment",
+  "type": "module",
+  "workspaces": [
+    "packages/contracts",
+    "apps/api",
+    "apps/web"
+  ],
+  "engines": {
+    "node": ">=24.11.0 <25"
+  },
+  "packageManager": "npm@11.19.1",
+  "scripts": {
+    "lint": "npm run build:contracts && eslint . --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "npm run build:contracts && npm run typecheck --workspaces",
+    "test": "npm run build:contracts && npm run test --workspaces --if-present",
+    "test:unit": "npm run build:contracts && npm run test:unit --workspaces --if-present",
+    "test:integration": "npm run build:contracts && npm run test:integration --workspaces --if-present",
+    "build": "npm run build --workspaces",
+    "audit:prod": "npm audit --omit=dev",
+    "infra:up": "docker compose up -d --wait postgres mailpit",
+    "infra:down": "docker compose down",
+    "db:check": "npm run db:check -w @fena/api",
+    "build:contracts": "npm run build -w @fena/contracts",
+    "test:e2e": "npm run build:contracts && npm run build -w @fena/api && npm run build -w @fena/web && npm run test:e2e -w @fena/web"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "eslint": "10.15.0",
+    "eslint-config-prettier": "10.1.8",
+    "eslint-plugin-react-hooks": "7.1.1",
+    "globals": "17.14.0",
+    "prettier": "3.10.1",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.74.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "cpu-features": false,
+    "ssh2": false,
+    "protobufjs": false,
+    "fsevents": false,
+    "esbuild@0.25.12": true
+  },
+  "overrides": {
+    "@esbuild-kit/core-utils": {
+      "esbuild": "0.28.2"
+    }
+  }
+}
